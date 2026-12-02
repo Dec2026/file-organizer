@@ -1,6 +1,2 @@
-## Screenshots
-**Before**
-![Before](Before.png)
-
-**After**
-![After](After.png)
+![Before](before.png)
+![After](after.png)
